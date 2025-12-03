@@ -1,0 +1,1 @@
+phyloaitchison - an R package for calculating phylogenetic aware beta-diversity metric (in the spirit of generalized UniFrac) which takes into accout compositionality of microbiome data (in the spirit of robust Aitchison distance)
